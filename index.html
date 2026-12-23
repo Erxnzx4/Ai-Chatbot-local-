@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Knowledge Bot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <h1>Personal Bot</h1>
+        <p class="subtitle">Knows only what you teach it (Offline TF-IDF)</p>
+      </div>
+      <button id="toggleTeachBtn" class="btn-outline">+ Teach</button>
+    </header>
+
+    <!-- Chat Area -->
+    <main id="chatBox" class="chat-box">
+      <div class="msg bot">
+        Hello! I only know what you teach me. Try asking:
+        <br>• What is a computer?
+        <br>• What are the parts of a computer?
+        <br>• Advantages and disadvantages of a computer
+      </div>
+    </main>
+
+    <!-- Teach Panel (Hidden by default) -->
+    <section id="teachPanel" class="teach-panel hidden">
+      <h2>Teach Me Something New</h2>
+      <input id="topicInput" type="text" placeholder="Topic / Keywords (e.g., ram memory)" />
+      <textarea id="answerInput" rows="3" placeholder="Write the exact answer you want me to remember..."></textarea>
+      <div class="teach-actions">
+        <button id="saveKnowledgeBtn" class="btn-primary">Save Note</button>
+        <button id="closeTeachBtn" class="btn-outline">Close</button>
+      </div>
+      <p id="teachStatus" class="status-text"></p>
+    </section>
+
+    <!-- Input Bar -->
+    <form id="chatForm" class="input-bar">
+      <input id="userInput" type="text" placeholder="Ask from your notes..." autocomplete="off" />
+      <button type="submit" class="btn-primary">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
